@@ -126,4 +126,19 @@ Summary export:
 - `GET /summary/export/csv`
 - `GET /summary/export/excel`
 
+## Smoke Test
+สคริปต์นี้จะ start server (พอร์ต `3010`) แล้วเรียก API หลัก ๆ ให้ครบ flow
+```bash
+node scripts/smoke.mjs
+```
+หมายเหตุ: จะมีการสร้างข้อมูลทดสอบลง DB ตาม `.env`
+
+## Database Script 
+ถ้าบริษัทต้องสร้าง DB/ตารางเองแบบไม่ให้ระบบสร้างอัตโนมัติ สามารถใช้ไฟล์ `prisma/schema.sql` ได้ (เป็น SQL สำหรับสร้าง schema + tables ทั้งหมดจาก `prisma/schema.prisma`)
+
+ตัวอย่าง (PostgreSQL):
+```sql
+CREATE DATABASE db_edvisory;
+```
+แล้วค่อยรัน `prisma/schema.sql` ใน database ที่สร้างไว้
 

@@ -1,0 +1,68 @@
+{
+  "UNAUTHORIZED": "Unauthorized",
+  "VALIDATION_ERROR": "Invalid input",
+
+  "AUTH_HEADER_REQUIRED": "Authorization header is required",
+  "AUTH_INVALID_FORMAT": "Invalid authorization format",
+  "AUTH_TOKEN_REQUIRED": "Token is required",
+  "AUTH_TOKEN_INVALID_OR_EXPIRED": "Invalid or expired token",
+
+  "REGISTER_SUCCESS": "Register success",
+  "LOGIN_SUCCESS": "Login success",
+  "LOGOUT_SUCCESS": "Logout success",
+  "LOGOUT_ALL_SUCCESS": "Logout all devices success",
+  "INVALID_EMAIL_OR_PASSWORD": "Invalid email or password",
+  "USERNAME_OR_EMAIL_EXISTS": "Username or email already exists",
+  "USER_INACTIVE": "User account is inactive",
+
+  "ACCOUNT_CREATED": "Account created successfully",
+  "ACCOUNT_UPDATED": "Account updated successfully",
+  "ACCOUNT_DELETED": "Account deleted successfully",
+  "ACCOUNT_NOT_FOUND": "Account not found",
+  "ACCOUNT_ID_REQUIRED": "Account id is required",
+
+  "CATEGORY_CREATED": "Category created successfully",
+  "CATEGORY_UPDATED": "Category updated successfully",
+  "CATEGORY_DELETED": "Category deleted successfully",
+  "CATEGORY_NOT_FOUND": "Category not found",
+  "CATEGORY_ID_REQUIRED": "Category id is required",
+  "CATEGORY_TYPE_NOT_MATCH": "Category type does not match transaction type",
+
+  "TRANSACTION_CREATED": "Transaction created successfully",
+  "TRANSACTION_UPDATED": "Transaction updated successfully",
+  "TRANSACTION_DELETED": "Transaction deleted successfully",
+  "TRANSACTION_NOT_FOUND": "Transaction not found",
+  "TRANSACTION_ID_REQUIRED": "Transaction id is required",
+
+  "SLIP_REQUIRED": "Slip image is required",
+  "SLIP_UPLOADED": "Slip uploaded successfully",
+
+  "MONTHLY_BUDGET_SAVED": "Monthly budget saved successfully",
+  "MONTHLY_BUDGET_NOT_FOUND": "Monthly budget not found",
+
+  "EXPORT_JSON_SUCCESS": "Export JSON successfully",
+  "EXPORT_CSV_SUCCESS": "Export CSV successfully",
+  "EXPORT_EXCEL_SUCCESS": "Export Excel successfully",
+  "EXPORT_SUMMARY_JSON_SUCCESS": "Export summary JSON successfully",
+  "EXPORT_SUMMARY_CSV_SUCCESS": "Export summary CSV successfully",
+  "EXPORT_SUMMARY_EXCEL_SUCCESS": "Export summary Excel successfully",
+  "JSON_FILE_REQUIRED": "JSON file is required",
+  "CSV_FILE_REQUIRED": "CSV file is required",
+  "EXCEL_FILE_REQUIRED": "Excel file is required",
+  "EXCEL_WORKSHEET_NOT_FOUND": "Excel worksheet not found",
+  "INVALID_JSON_FORMAT": "Invalid JSON format. Expected array or { transactions: [] }",
+  "IMPORT_JSON_COMPLETED": "Import JSON completed",
+  "IMPORT_CSV_COMPLETED": "Import CSV completed",
+  "IMPORT_EXCEL_COMPLETED": "Import Excel completed",
+  "IMPORTED": "Imported",
+  "SUCCESS": "success",
+  "FAILED": "failed",
+  "INVALID_TRANSACTION_TYPE": "Invalid transaction type",
+  "INVALID_TRANSACTION_DATE": "Invalid transaction date",
+  "INVALID_AMOUNT": "Invalid amount",
+
+  "MONTH_YEAR_REQUIRED": "Month and year are required for monthly summary",
+  "YEAR_REQUIRED": "Year is required for yearly summary",
+  "START_END_DATE_REQUIRED": "Start date and end date are required for range summary",
+  "INVALID_PERIOD": "Invalid period"
+}

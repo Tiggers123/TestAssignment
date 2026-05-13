@@ -3,3 +3,14 @@ node_modules
 .env
 
 /generated/prisma
+
+# Build outputs
+/dist
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+prisma.config.js
+prisma.config.js.map
+prisma.config.d.ts
+prisma.config.d.ts.map

@@ -1,0 +1,68 @@
+{
+  "UNAUTHORIZED": "กรุณาเข้าสู่ระบบ",
+  "VALIDATION_ERROR": "ข้อมูลไม่ถูกต้อง",
+
+  "AUTH_HEADER_REQUIRED": "ต้องระบุ Authorization header",
+  "AUTH_INVALID_FORMAT": "รูปแบบ Authorization ไม่ถูกต้อง",
+  "AUTH_TOKEN_REQUIRED": "ต้องระบุโทเคน",
+  "AUTH_TOKEN_INVALID_OR_EXPIRED": "โทเคนไม่ถูกต้องหรือหมดอายุ",
+
+  "REGISTER_SUCCESS": "สมัครสมาชิกสำเร็จ",
+  "LOGIN_SUCCESS": "เข้าสู่ระบบสำเร็จ",
+  "LOGOUT_SUCCESS": "ออกจากระบบสำเร็จ",
+  "LOGOUT_ALL_SUCCESS": "ออกจากระบบทุกอุปกรณ์สำเร็จ",
+  "INVALID_EMAIL_OR_PASSWORD": "อีเมลหรือรหัสผ่านไม่ถูกต้อง",
+  "USERNAME_OR_EMAIL_EXISTS": "ชื่อผู้ใช้หรืออีเมลนี้ถูกใช้งานแล้ว",
+  "USER_INACTIVE": "บัญชีผู้ใช้นี้ถูกปิดใช้งาน",
+
+  "ACCOUNT_CREATED": "สร้างบัญชีสำเร็จ",
+  "ACCOUNT_UPDATED": "แก้ไขบัญชีสำเร็จ",
+  "ACCOUNT_DELETED": "ลบบัญชีสำเร็จ",
+  "ACCOUNT_NOT_FOUND": "ไม่พบบัญชี",
+  "ACCOUNT_ID_REQUIRED": "กรุณาระบุรหัสบัญชี",
+
+  "CATEGORY_CREATED": "สร้างหมวดหมู่สำเร็จ",
+  "CATEGORY_UPDATED": "แก้ไขหมวดหมู่สำเร็จ",
+  "CATEGORY_DELETED": "ลบหมวดหมู่สำเร็จ",
+  "CATEGORY_NOT_FOUND": "ไม่พบหมวดหมู่",
+  "CATEGORY_ID_REQUIRED": "กรุณาระบุรหัสหมวดหมู่",
+  "CATEGORY_TYPE_NOT_MATCH": "ประเภทหมวดหมู่ไม่ตรงกับประเภทรายการ",
+
+  "TRANSACTION_CREATED": "สร้างรายการสำเร็จ",
+  "TRANSACTION_UPDATED": "แก้ไขรายการสำเร็จ",
+  "TRANSACTION_DELETED": "ลบรายการสำเร็จ",
+  "TRANSACTION_NOT_FOUND": "ไม่พบรายการ",
+  "TRANSACTION_ID_REQUIRED": "กรุณาระบุรหัสรายการ",
+
+  "SLIP_REQUIRED": "กรุณาแนบรูปสลิป",
+  "SLIP_UPLOADED": "อัปโหลดสลิปสำเร็จ",
+
+  "MONTHLY_BUDGET_SAVED": "บันทึกงบรายเดือนสำเร็จ",
+  "MONTHLY_BUDGET_NOT_FOUND": "ไม่พบงบรายเดือน",
+
+  "EXPORT_JSON_SUCCESS": "ส่งออกไฟล์ JSON สำเร็จ",
+  "EXPORT_CSV_SUCCESS": "ส่งออกไฟล์ CSV สำเร็จ",
+  "EXPORT_EXCEL_SUCCESS": "ส่งออกไฟล์ Excel สำเร็จ",
+  "EXPORT_SUMMARY_JSON_SUCCESS": "ส่งออกสรุปผลเป็น JSON สำเร็จ",
+  "EXPORT_SUMMARY_CSV_SUCCESS": "ส่งออกสรุปผลเป็น CSV สำเร็จ",
+  "EXPORT_SUMMARY_EXCEL_SUCCESS": "ส่งออกสรุปผลเป็น Excel สำเร็จ",
+  "JSON_FILE_REQUIRED": "กรุณาแนบไฟล์ JSON",
+  "CSV_FILE_REQUIRED": "กรุณาแนบไฟล์ CSV",
+  "EXCEL_FILE_REQUIRED": "กรุณาแนบไฟล์ Excel",
+  "EXCEL_WORKSHEET_NOT_FOUND": "ไม่พบชีตในไฟล์ Excel",
+  "INVALID_JSON_FORMAT": "รูปแบบ JSON ไม่ถูกต้อง ต้องเป็น array หรือ { transactions: [] }",
+  "IMPORT_JSON_COMPLETED": "นำเข้าไฟล์ JSON เสร็จสิ้น",
+  "IMPORT_CSV_COMPLETED": "นำเข้าไฟล์ CSV เสร็จสิ้น",
+  "IMPORT_EXCEL_COMPLETED": "นำเข้าไฟล์ Excel เสร็จสิ้น",
+  "IMPORTED": "นำเข้า",
+  "SUCCESS": "สำเร็จ",
+  "FAILED": "ล้มเหลว",
+  "INVALID_TRANSACTION_TYPE": "ประเภทรายการไม่ถูกต้อง",
+  "INVALID_TRANSACTION_DATE": "วันที่ทำรายการไม่ถูกต้อง",
+  "INVALID_AMOUNT": "จำนวนเงินไม่ถูกต้อง",
+
+  "MONTH_YEAR_REQUIRED": "กรุณาระบุเดือนและปีสำหรับสรุปรายเดือน",
+  "YEAR_REQUIRED": "กรุณาระบุปีสำหรับสรุปรายปี",
+  "START_END_DATE_REQUIRED": "กรุณาระบุวันเริ่มต้นและวันสิ้นสุด",
+  "INVALID_PERIOD": "รูปแบบช่วงเวลาสรุปไม่ถูกต้อง"
+}
